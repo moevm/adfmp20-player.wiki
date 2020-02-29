@@ -35,4 +35,5 @@
 ### Макет пользовательского интерфейса
 ![](https://sun9-68.userapi.com/c205716/v205716678/87a7b/ayK1vn-qhHc.jpg)
 ![](https://sun9-5.userapi.com/c205716/v205716678/87a82/NfvA9Dmv-m0.jpg)
+
 Ссылка на макет: https://www.figma.com/file/VOkXIaZy7DICB0XgLCLYxj/MUSIC?node-id=52%3A2
