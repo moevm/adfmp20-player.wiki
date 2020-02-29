@@ -34,5 +34,4 @@
 
 ### Макет пользовательского интерфейса
 
-![](file:///C:/Users/Admin/Desktop/%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81.png)
 Ссылка на макет: https://www.figma.com/file/VOkXIaZy7DICB0XgLCLYxj/MUSIC?node-id=52%3A2
