@@ -52,7 +52,9 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Разработанное приложение | 2  | 0 | 0 | 1 | 3|
 | VKFeed | 5  | 0 | 0 | 1 | 6|
+
 ## UC-3. Поиск песни
+Таблица 6 - Количество действий по каждому виду взаимодействия (UC-3. Поиск песни)
 |               | Click | Scroll | Text Input | Waiting |SUM |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | UC-3 | 3  | 1 | 1 | 0 | 5|
@@ -61,6 +63,26 @@
 <img src="https://sun9-58.userapi.com/c857436/v857436068/1df4be/zWmMoS-UydE.jpg" width="230">
 <img src="https://sun9-47.userapi.com/c857436/v857436068/1df4ea/suiR1ip83AU.jpg" width="230">
 <img src="https://sun9-45.userapi.com/c857436/v857436068/1df4a5/clDg8dCTcME.jpg" width="230">
+
+### Аналог. Приложение "VKFeed"
+Таблица 7 - Количество действий по каждому виду взаимодействия для аналога (UC-3. Поиск песни)
+|               | Click | Scroll | Text Input | Waiting |SUM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| VKFeed | 3  | 1 | 1 | 0 | 5|
+<img src="https://sun9-14.userapi.com/c858220/v858220433/1d529d/nYFH6yDl9Ro.jpg" width="230">
+<img src="https://sun9-14.userapi.com/c858220/v858220433/1d52a6/hsad4HhMcdE.jpg" width="230">
+<img src="https://sun9-41.userapi.com/c858220/v858220433/1d52ad/zO6dipSSp40.jpg" width="230">
+<img src="https://sun9-53.userapi.com/c858220/v858220433/1d52b4/H5Nb9fNYQUY.jpg" width="230">
+<img src="https://sun9-65.userapi.com/c858220/v858220433/1d5296/aPQVb1sevfM.jpg" width="230">
+
+### Сравнение с аналогом
+Таблица 8 - Сводная таблица количества действий по каждому виду взаимодействия (UC-3. Поиск песни)
+
+|               | Click | Scroll | Text Input | Waiting |SUM |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Разработанное приложение | 3 | 1 | 1 | 0 | 5|
+| VKFeed | 3 | 1 | 1 | 0 | 5|
+
 
 ## UC-4. Работа с плеером
 |               | Click | Scroll | Text Input | Waiting |SUM |
